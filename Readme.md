@@ -21,7 +21,7 @@ flowchart LR
     B --> C[Gaussian Blur]
     C --> D[Sobel Edge Detection]
     D --> E[Output Image]
-    
+
 ```
 ## Image Processing Demo
 
@@ -162,3 +162,5 @@ Performance may vary depending on GPU hardware, runtime environment and workload
 This project demonstrates the practical application of parallel computing, GPU architecture and CUDA memory optimization techniques to computationally intensive image processing workloads.
 
 Developed as an academic Parallel and Distributed Computing project.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tayabhayat/cuda-parallel-image-processing/blob/main/PDC_Proejct_File.ipynb)
