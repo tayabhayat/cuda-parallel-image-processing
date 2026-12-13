@@ -21,7 +21,23 @@ flowchart LR
     B --> C[Gaussian Blur]
     C --> D[Sobel Edge Detection]
     D --> E[Output Image]
+    
 ```
+## Image Processing Demo
+
+The following images demonstrate the actual output of the CUDA image processing pipeline.
+
+![CUDA Image Processing Demo](assets/pipeline_demo.png)
+
+| Original RGB | Grayscale |
+|---|---|
+| ![Original](assets/original.png) | ![Grayscale](assets/grayscale.png) |
+
+| Gaussian Blur | Sobel Edge Detection |
+|---|---|
+| ![Gaussian Blur](assets/gaussian_blur.png) | ![Sobel](assets/sobel_edges.png) |
+
+All processed images are generated using the project's CUDA implementation.
 
 ## Implementations
 
