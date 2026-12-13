@@ -1,0 +1,4 @@
+block,kernel_ms_per_image
+16x16,0.18690
+8x8,0.20663
+32x8,0.25658
